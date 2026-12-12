@@ -140,3 +140,69 @@ http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7618.ts
 
 #EXTINF:-1 tvg-id="" tvg-name="SPOTV HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",SPOTV HD
 http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/149807.ts
+
+#EXTINF:-1 tvg-id="tntsports1.uk" tvg-name="TNT SPORT 1 50 FPS" tvg-logo="https://lo1.in/uk/tntsport.png" group-title="UK | UK SPORTS 50FPS",TNT SPORT 1 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084873.m3u8
+
+#EXTINF:-1 tvg-id="tntsports2.uk" tvg-name="TNT SPORT 2 50 FPS" tvg-logo="https://lo1.in/uk/tntsport.png" group-title="UK | UK SPORTS 50FPS",TNT SPORT 2 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084872.m3u8
+
+#EXTINF:-1 tvg-id="tntsports3.uk" tvg-name="TNT SPORT 3 50 FPS" tvg-logo="https://lo1.in/uk/tntsport.png" group-title="UK | UK SPORTS 50FPS",TNT SPORT 3 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084871.m3u8
+
+#EXTINF:-1 tvg-id="tntsports4.uk" tvg-name="TNT SPORT 4 50 FPS" tvg-logo="https://lo1.in/uk/tntsport.png" group-title="UK | UK SPORTS 50FPS",TNT SPORT 4 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084870.m3u8
+
+#EXTINF:-1 tvg-id="tntsportsultimateuhd.uk" tvg-name="TNT SPORT Ultimate 4K" tvg-logo="https://lo1.in/uk/tntsport.png" group-title="UK | UK SPORTS 50FPS",TNT SPORT Ultimate 4K
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1222386.m3u8
+
+#EXTINF:-1 tvg-id="premiersports1.uk" tvg-name="PREMIER SPORTS 1 50 FPS" tvg-logo="https://lo1.in/uk/prsp10.png" group-title="UK | UK SPORTS 50FPS",PREMIER SPORTS 1 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084869.m3u8
+
+#EXTINF:-1 tvg-id="premiersports2.uk" tvg-name="PREMIER SPORTS 2 50 FPS" tvg-logo="https://lo1.in/uk/prsp20.png" group-title="UK | UK SPORTS 50FPS",PREMIER SPORTS 2 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084868.m3u8
+
+#EXTINF:-1 tvg-id="skysportspremiereleague.uk" tvg-name="SKY SPORTS PREMIER LEAGUE 50 FPS" tvg-logo="https://lo1.in/uk/skyspplg.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS PREMIER LEAGUE 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084883.m3u8
+
+#EXTINF:-1 tvg-id="skysportsmainevent.uk" tvg-name="SKY SPORTS MAIN EVENTS 50 FPS" tvg-logo="https://lo1.in/uk/skyspmnev.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS MAIN EVENTS 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084884.m3u8
+
+#EXTINF:-1 tvg-id="skysportsmainevent.uk" tvg-name="SKY SPORTS MAIN EVENTS UHD" tvg-logo="https://lo1.in/uk/skyspmnev.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS MAIN EVENTS UHD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1256710.m3u8
+
+#EXTINF:-1 tvg-id="skysportsfootball.uk" tvg-name="SKY SPORTS FOOTBALL 50 FPS" tvg-logo="https://lo1.in/uk/skyspfb.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS FOOTBALL 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084881.m3u8
+
+#EXTINF:-1 tvg-id="skysportsfootball.uk" tvg-name="SKY SPORTS FOOTBALL UHD" tvg-logo="https://lo1.in/uk/skyspfb.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS FOOTBALL UHD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1222389.m3u8
+
+#EXTINF:-1 tvg-id="skysportsnews.uk" tvg-name="SKY SPORTS NEWS 50 FPS" tvg-logo="https://lo1.in/uk/skyspns.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS NEWS 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084882.m3u8
+
+#EXTINF:-1 tvg-id="skysportsmix.uk" tvg-name="SKY SPORTS MIX 50 FPS" tvg-logo="https://lo1.in/uk/skyspmi.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS MIX 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084876.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="SKY SPORTS ARENA 50 FPS" tvg-logo="https://lo1.in/uk/skysparn0.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS ARENA 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084878.m3u8
+
+#EXTINF:-1 tvg-id="skysportscricket.uk" tvg-name="SKY SPORTS CRICKET 50 FPS" tvg-logo="https://lo1.in/uk/skyspcrk0.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS CRICKET 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084880.m3u8
+
+#EXTINF:-1 tvg-id="skysportscricket.uk" tvg-name="SKY SPORTS CRICKET UHD" tvg-logo="https://lo1.in/uk/skyspcrk0.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS CRICKET UHD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1222388.m3u8
+
+#EXTINF:-1 tvg-id="skysportsgolf.uk" tvg-name="SKY SPORTS GOLF 50 FPS" tvg-logo="https://lo1.in/uk/skyspgl.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS GOLF 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084879.m3u8
+
+#EXTINF:-1 tvg-id="skysportsaction.uk" tvg-name="SKY SPORTS NFL/ACTION 50 FPS" tvg-logo="https://lo1.in/uk/skyspnf.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS NFL/ACTION 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084877.m3u8
+
+#EXTINF:-1 tvg-id="skysportsracing.uk" tvg-name="SKY SPORTS RACING 50 FPS" tvg-logo="https://lo1.in/uk/skyspsr.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS RACING 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084874.m3u8
+
+#EXTINF:-1 tvg-id="skysportsf1.uk" tvg-name="SKY SPORTS F1 50 FPS" tvg-logo="https://lo1.in/it/skts1.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS F1 50 FPS
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1084875.m3u8
+
+#EXTINF:-1 tvg-id="skysportsf1.uk" tvg-name="SKY SPORTS F1 UHD" tvg-logo="https://lo1.in/it/skts1.png" group-title="UK | UK SPORTS 50FPS",SKY SPORTS F1 UHD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1222387.m3u8
