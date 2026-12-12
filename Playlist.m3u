@@ -1,3 +1,142 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Indosiar HD" group-title="Nasional",Indosiar HD
-http://premdnslus.com/live/MAG93CJP6SD/MDAVH36A/1139211.ts
+#EXTM3U url-tvg="http://premdnslus.com:80/xmltv.php?username=VH1FU1QS&password=C3FY1GXB"
+
+#EXTINF:-1 tvg-id="metrotv.id" tvg-name="METRO TV HD" tvg-logo="https://lo1.in/indo/metr.png" group-title="ID | INDONESIA",METRO TV HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/34413.ts
+
+#EXTINF:-1 tvg-id="beritasatu.id" tvg-name="BERITA SATU HD" tvg-logo="https://lo1.in/indo/ber.png" group-title="ID | INDONESIA",BERITA SATU HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/34408.ts
+
+#EXTINF:-1 tvg-id="cnbc.id" tvg-name="CNBC ASIA HD" tvg-logo="https://lo1.in/indo/cnb.png" group-title="ID | INDONESIA",CNBC ASIA HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/34410.ts
+
+#EXTINF:-1 tvg-id="cnninternational.id" tvg-name="CNN INDONESIA HD" tvg-logo="https://lo1.in/indo/cnd.png" group-title="ID | INDONESIA",CNN INDONESIA HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/34411.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="Mentari TV" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Mentari TV
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/34412.ts
+
+#EXTINF:-1 tvg-id="inews.id" tvg-name="INEWS TV HD" tvg-logo="https://lo1.in/indo/inw.png" group-title="ID | INDONESIA",INEWS TV HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/149820.ts
+
+#EXTINF:-1 tvg-id="trans7.id" tvg-name="TRANS 7 HD" tvg-logo="https://lo1.in/indo/tran.png" group-title="ID | INDONESIA",TRANS 7 HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/34419.ts
+
+#EXTINF:-1 tvg-id="transtv.id" tvg-name="TRANS TV HD" tvg-logo="https://lo1.in/indo/tra1.png" group-title="ID | INDONESIA",TRANS TV HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/34420.ts
+
+#EXTINF:-1 tvg-id="celestialmovies.id" tvg-name="CELESTIAL MOVIE HD" tvg-logo="https://lo1.in/indo/celm.png" group-title="ID | INDONESIA",CELESTIAL MOVIE HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/149823.ts
+
+#EXTINF:-1 tvg-id="gtv.id" tvg-name="GTV HD" tvg-logo="https://lo1.in/indo/gtv.png" group-title="ID | INDONESIA",GTV HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/149821.ts
+
+#EXTINF:-1 tvg-id="mnctv.id" tvg-name="MNC TV HD" tvg-logo="https://lo1.in/indo/mnc20.png" group-title="ID | INDONESIA",MNC TV HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/149819.ts
+
+#EXTINF:-1 tvg-id="rctihd.id" tvg-name="RCTI HD" tvg-logo="https://lo1.in/indo/rct.png" group-title="ID | INDONESIA",RCTI HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/149818.ts
+
+#EXTINF:-1 tvg-id="tvri.id" tvg-name="TVRI HD" tvg-logo="https://lo1.in/indo/pem0.png" group-title="ID | INDONESIA",TVRI HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/149817.ts
+
+#EXTINF:-1 tvg-id="galaxy.id" tvg-name="Galaxy HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Galaxy HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/149836.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="CGTN DOCUMENTARY" tvg-logo="https://lo1.in/car/cgtdoc.png" group-title="ID | INDONESIA",CGTN DOCUMENTARY
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7611.ts
+
+#EXTINF:-1 tvg-id="lifetime.id" tvg-name="LIFETIME" tvg-logo="https://lo1.in/indo/lft.png" group-title="ID | INDONESIA",LIFETIME
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7619.ts
+
+#EXTINF:-1 tvg-id="antv.id" tvg-name="ANTV" tvg-logo="https://lo1.in/indo/ant.png" group-title="ID | INDONESIA",ANTV
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7621.ts
+
+#EXTINF:-1 tvg-id="crimeinvestigation.id" tvg-name="CRIME INVESTIGATION HD" tvg-logo="https://lo1.in/indo/crig.png" group-title="ID | INDONESIA",CRIME INVESTIGATION HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7627.ts
+
+#EXTINF:-1 tvg-id="hits.id" tvg-name="HITS HD" tvg-logo="https://lo1.in/indo/hit.png" group-title="ID | INDONESIA",HITS HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7649.ts
+
+#EXTINF:-1 tvg-id="hitsmovies.id" tvg-name="HITS MOVIES HD" tvg-logo="https://lo1.in/indo/him.png" group-title="ID | INDONESIA",HITS MOVIES HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7628.ts
+
+#EXTINF:-1 tvg-id="arirang.id" tvg-name="ARIRANG HD" tvg-logo="https://lo1.in/indo/ari.png" group-title="ID | INDONESIA",ARIRANG HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7637.ts
+
+#EXTINF:-1 tvg-id="aljazeeraenglish.id" tvg-name="AL JAZEERA ENGLISH HD" tvg-logo="https://lo1.in/indo/alj.png" group-title="ID | INDONESIA",AL JAZEERA ENGLISH HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7640.ts
+
+#EXTINF:-1 tvg-id="idx.id" tvg-name="IDX CHANNEL" tvg-logo="https://lo1.in/indo/ix.png" group-title="ID | INDONESIA",IDX CHANNEL
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7645.ts
+#EXTINF:-1 tvg-id="" tvg-name="Travel HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Travel HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1139148.ts
+
+#EXTINF:-1 tvg-id="animax.id" tvg-name="ANIMAX HD" tvg-logo="https://lo1.in/indo/ani.png" group-title="ID | INDONESIA",ANIMAX HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7653.ts
+
+#EXTINF:-1 tvg-id="alquranalkareem.id" tvg-name="AL QURAN AL KAREEM" tvg-logo="https://lo1.in/indo/alq.png" group-title="ID | INDONESIA",AL QURAN AL KAREEM
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7659.ts
+
+#EXTINF:-1 tvg-id="nickelodeonjr.id" tvg-name="NICK JR" tvg-logo="https://lo1.in/MALAY/nickd.png" group-title="ID | INDONESIA",NICK JR
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/3248.ts
+
+#EXTINF:-1 tvg-id="nickelodeonjr.id" tvg-name="NICK JR HD" tvg-logo="https://lo1.in/indo/nkjr.png" group-title="ID | INDONESIA",NICK JR HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7665.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="JTV" tvg-logo="https://lo1.in/indo/jtv.png" group-title="ID | INDONESIA",JTV
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7671.ts
+
+#EXTINF:-1 tvg-id="citradangdut.id" tvg-name="Citra Dangdut HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Citra Dangdut HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1139237.ts
+
+#EXTINF:-1 tvg-id="citradrama.id" tvg-name="Citra Drama HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Citra Drama HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1139236.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="Horee HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Horee HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1139212.ts
+
+#EXTINF:-1 tvg-id="indosiar.id" tvg-name="Indosiar HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Indosiar HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1139211.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="Flik TV HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Flik TV HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1139210.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="IMC HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",IMC HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1139209.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="MOJI HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",MOJI HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1139206.ts
+
+#EXTINF:-1 tvg-id="bioskopindonesia.id" tvg-name="Bioskop Indonesia HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Bioskop Indonesia HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1139190.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="Aniplus TV" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Aniplus TV
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1139189.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="Da Vinci Learning TV" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Da Vinci Learning TV
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1139185.ts
+
+#EXTINF:-1 tvg-id="dunialain.id" tvg-name="Dunia Lain" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Dunia Lain
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1139181.ts
+
+#EXTINF:-1 tvg-id="jaktv.id" tvg-name="JAK TV" tvg-logo="https://lo1.in/indo/jk0.png" group-title="ID | INDONESIA",JAK TV
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7672.ts
+
+#EXTINF:-1 tvg-id="kompastv.id" tvg-name="KOMPAS TV" tvg-logo="https://lo1.in/indo/kom.png" group-title="ID | INDONESIA",KOMPAS TV
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7675.ts
+
+#EXTINF:-1 tvg-id="rtv.id" tvg-name="RTV HD" tvg-logo="https://lo1.in/indo/rtv.png" group-title="ID | INDONESIA",RTV HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7674.ts
+
+#EXTINF:-1 tvg-id="nettv.id" tvg-name="NET TV HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",NET TV HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/149816.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="Cinema World" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",Cinema World
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/149812.ts
+
+#EXTINF:-1 tvg-id="fightsports.id" tvg-name="FIGHT SPORTS HD" tvg-logo="https://lo1.in/indo/fhg.png" group-title="ID | INDONESIA",FIGHT SPORTS HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/7618.ts
+
+#EXTINF:-1 tvg-id="" tvg-name="SPOTV HD" tvg-logo="https://lo1.in/indo/flg.png" group-title="ID | INDONESIA",SPOTV HD
+http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/149807.ts
