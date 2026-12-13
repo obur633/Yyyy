@@ -452,128 +452,55 @@ http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1415328.m3u8
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1415329.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="AF-WAFCON| TV3 GHANA" tvg-logo="https://lo1.in/af/tv3gha.png" group-title="VIP | FOOTBALL PPV",AF-WAFCON| TV3 GHANA
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1415332.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="✦●✦ CINEMA ✦●✦" tvg-logo="https://lo1.in/FCB/beinet1.png" group-title="AR | BEIN ENTERTAINMENT",✦●✦ CINEMA ✦●✦
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/33318.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN MOVIES 1 HD" tvg-logo="https://lo1.in/beinn/beinm1pre0.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN MOVIES 1 HD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/12761.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN MOVIES 1 HEVC" tvg-logo="https://lo1.in/beinn/beinm1pre0.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN MOVIES 1 HEVC
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287700.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN MOVIES 2 HD" tvg-logo="https://lo1.in/beinn/beinm2act0.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN MOVIES 2 HD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/12760.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN MOVIES 2 HEVC" tvg-logo="https://lo1.in/beinn/beinm2act0.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN MOVIES 2 HEVC
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287699.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN MOVIES 3 HD" tvg-logo="https://lo1.in/beinn/bm3.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN MOVIES 3 HD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/12759.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN MOVIES 3 HEVC" tvg-logo="https://lo1.in/beinn/bm3.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN MOVIES 3 HEVC
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287698.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN MOVIES 4 HD" tvg-logo="https://lo1.in/beinn/beinm4famm.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN MOVIES 4 HD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/12758.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN MOVIES 4 HEVC" tvg-logo="https://lo1.in/beinn/beinm4famm.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN MOVIES 4 HEVC
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287697.m3u8
-#EXTINF:-1 tvg-id="boxoffice.qa" tvg-name="BEIN| BEIN BOX OFFICE 1 FHD" tvg-logo="https://lo1.in/beinn/beinbo10.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN BOX OFFICE 1 FHD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/153133.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN BOX OFFICE 2 FHD" tvg-logo="https://lo1.in/beinn/beinbo20.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN BOX OFFICE 2 FHD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/153134.m3u8
-#EXTINF:-1 tvg-id="foxmovies.qa" tvg-name="BEIN| BEIN FOX MOVIES HD" tvg-logo="https://lo1.in/beinn/fxrewa0.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN FOX MOVIES HD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1147.m3u8
-#EXTINF:-1 tvg-id="foxmoviesaction.qa" tvg-name="BEIN| BEIN FOX MOVIES ACTION HD" tvg-logo="https://lo1.in/FCB/fxacm.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN FOX MOVIES ACTION HD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/22787.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN|  BEIN CINEMA HD" tvg-logo="https://lo1.in/FCB/beinet1.png" group-title="AR | BEIN ENTERTAINMENT",BEIN|  BEIN CINEMA HD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/6468.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN STAR MOVIES HD" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN STAR MOVIES HD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287685.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN STAR FILMS HEVC" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN STAR FILMS HEVC
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287691.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN STAR FILMS HD" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN STAR FILMS HD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287687.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| STAR MOVIES HEVC" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| STAR MOVIES HEVC
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287693.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 1 MOVIES" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 1 MOVIES
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142115.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 2 MOVIES" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 2 MOVIES
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142114.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 3 MOVIES" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 3 MOVIES
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142113.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 4 MOVIES" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 4 MOVIES
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142112.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 5 MOVIES" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 5 MOVIES
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142111.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 6 MOVIES" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 6 MOVIES
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142110.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 7 MOVIES" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 7 MOVIES
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142109.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 8 MOVIES" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 8 MOVIES
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142108.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 2023 1" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 2023 1
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142107.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 2023 2" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 2023 2
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142106.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 2023 3" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 2023 3
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142105.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 2023 4" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 2023 4
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142104.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="✦●✦ SERIES ✦●✦" tvg-logo="https://lo1.in/FCB/beinet1.png" group-title="AR | BEIN ENTERTAINMENT",✦●✦ SERIES ✦●✦
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/33317.m3u8
-#EXTINF:-1 tvg-id="beindrama.qa" tvg-name="BEIN| BEIN DRAMA HD" tvg-logo="https://lo1.in/beinn/beindra0.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN DRAMA HD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/97398.m3u8
-#EXTINF:-1 tvg-id="beinseries1.qa" tvg-name="BEIN| BEIN SERIES 1 FHD" tvg-logo="https://lo1.in/beinn/beinser100.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN SERIES 1 FHD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/22785.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN SERIES 1 HEVC" tvg-logo="https://lo1.in/beinn/beinser100.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN SERIES 1 HEVC
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287696.m3u8
-#EXTINF:-1 tvg-id="beinseries2.qa" tvg-name="BEIN| BEIN SERIES 2 FHD" tvg-logo="https://lo1.in/beinn/beinser20.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN SERIES 2 FHD
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/22786.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN SERIES 2 HEVC" tvg-logo="https://lo1.in/beinn/beinser20.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN SERIES 2 HEVC
-http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287695.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN FOX LIFE HD" tvg-logo="https://lo1.in/beinn/foxlf.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN FOX LIFE HD
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN FOX LIFE HD" tvg-logo="https://lo1.in/beinn/foxlf.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN FOX LIFE HD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/29163.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN STAR LIFE HD" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN STAR LIFE HD
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN STAR LIFE HD" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN STAR LIFE HD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287686.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN STAR SERIES HD" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN STAR SERIES HD
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN STAR SERIES HD" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN STAR SERIES HD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287684.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN STAR SERIRES HEVC" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN STAR SERIRES HEVC
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN STAR SERIRES HEVC" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN STAR SERIRES HEVC
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287690.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN ACTION HEVC" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN ACTION HEVC
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN ACTION HEVC" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN ACTION HEVC
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287692.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN DRAMA HEVC" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN DRAMA HEVC
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN DRAMA HEVC" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN DRAMA HEVC
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287694.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="✦●✦ DOCUMENTRIES✦●✦" tvg-logo="https://lo1.in/FCB/beinet1.png" group-title="AR | BEIN ENTERTAINMENT",✦●✦ DOCUMENTRIES✦●✦
+#EXTINF:-1 tvg-id="" tvg-name="✦●✦ DOCUMENTRIES✦●✦" tvg-logo="https://lo1.in/FCB/beinet1.png" group-title="SA | BEIN ENTERTAINMENT",✦●✦ DOCUMENTRIES✦●✦
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/33320.m3u8
-#EXTINF:-1 tvg-id="bbcearthenglish.qa" tvg-name="BEIN| BEIN BBC EARTH FHD" tvg-logo="https://lo1.in/FCB/bbcearth.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN BBC EARTH FHD
+#EXTINF:-1 tvg-id="bbcearthenglish.qa" tvg-name="BEIN| BEIN BBC EARTH FHD" tvg-logo="https://lo1.in/FCB/bbcearth.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN BBC EARTH FHD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/151526.m3u8
-#EXTINF:-1 tvg-id="gourmet.qa" tvg-name="BEIN| BEIN GOURMET HD" tvg-logo="https://lo1.in/beinn/gourmet1.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN GOURMET HD
+#EXTINF:-1 tvg-id="gourmet.qa" tvg-name="BEIN| BEIN GOURMET HD" tvg-logo="https://lo1.in/beinn/gourmet1.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN GOURMET HD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/22788.m3u8
-#EXTINF:-1 tvg-id="fatafeat.qa" tvg-name="BEIN| BEIN FATAFEAT HD" tvg-logo="https://lo1.in/beinn/fatafeat10.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN FATAFEAT HD
+#EXTINF:-1 tvg-id="fatafeat.qa" tvg-name="BEIN| BEIN FATAFEAT HD" tvg-logo="https://lo1.in/beinn/fatafeat10.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN FATAFEAT HD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/22790.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN FATAFEAT HEVC" tvg-logo="https://lo1.in/beinn/fatafeat0.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN FATAFEAT HEVC
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN FATAFEAT HEVC" tvg-logo="https://lo1.in/beinn/fatafeat0.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN FATAFEAT HEVC
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1149.m3u8
-#EXTINF:-1 tvg-id="outdoorchannel.qa" tvg-name="BEIN| BEIN OUTDOOR HD" tvg-logo="https://lo1.in/FCB/outdoor.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OUTDOOR HD
+#EXTINF:-1 tvg-id="outdoorchannel.qa" tvg-name="BEIN| BEIN OUTDOOR HD" tvg-logo="https://lo1.in/FCB/outdoor.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN OUTDOOR HD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/97399.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="AR| BEIN FOOD NETWORK HD" tvg-logo="https://lo1.in/uk/fodnet.png" group-title="AR | BEIN ENTERTAINMENT",AR| BEIN FOOD NETWORK HD
+#EXTINF:-1 tvg-id="" tvg-name="AR| BEIN FOOD NETWORK HD" tvg-logo="https://lo1.in/uk/fodnet.png" group-title="SA | BEIN ENTERTAINMENT",AR| BEIN FOOD NETWORK HD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142064.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="✦●✦ BEIN-KIDS ✦●✦" tvg-logo="https://lo1.in/FCB/beinet1.png" group-title="AR | BEIN ENTERTAINMENT",✦●✦ BEIN-KIDS ✦●✦
+#EXTINF:-1 tvg-id="" tvg-name="✦●✦ BEIN-KIDS ✦●✦" tvg-logo="https://lo1.in/FCB/beinet1.png" group-title="SA | BEIN ENTERTAINMENT",✦●✦ BEIN-KIDS ✦●✦
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/33316.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN BOOBMRANG HD" tvg-logo="https://lo1.in/beinn/bomr.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN BOOBMRANG HD
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN BOOBMRANG HD" tvg-logo="https://lo1.in/beinn/bomr.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN BOOBMRANG HD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/33835.m3u8
-#EXTINF:-1 tvg-id="dreamWorks.qa" tvg-name="BEIN| BEIN DREAMWORKS HD" tvg-logo="https://lo1.in/FCB/dreamwo.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN DREAMWORKS HD
+#EXTINF:-1 tvg-id="dreamWorks.qa" tvg-name="BEIN| BEIN DREAMWORKS HD" tvg-logo="https://lo1.in/FCB/dreamwo.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN DREAMWORKS HD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/91794.m3u8
-#EXTINF:-1 tvg-id="baraem.qa" tvg-name="BEIN| BEIN BARAEM 2 HD" tvg-logo="https://lo1.in/beinn/baraem.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN BARAEM 2 HD
+#EXTINF:-1 tvg-id="baraem.qa" tvg-name="BEIN| BEIN BARAEM 2 HD" tvg-logo="https://lo1.in/beinn/baraem.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN BARAEM 2 HD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/151524.m3u8
-#EXTINF:-1 tvg-id="baraem.qa" tvg-name="BEIN| BEIN BARAEM HD" tvg-logo="https://lo1.in/beinn/baraem.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN BARAEM HD
+#EXTINF:-1 tvg-id="baraem.qa" tvg-name="BEIN| BEIN BARAEM HD" tvg-logo="https://lo1.in/beinn/baraem.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN BARAEM HD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/22789.m3u8
-#EXTINF:-1 tvg-id="jeemtv.qa" tvg-name="BEIN| BEIN JEEM FHD" tvg-logo="https://lo1.in/beinn/beinjeem.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN JEEM FHD
+#EXTINF:-1 tvg-id="jeemtv.qa" tvg-name="BEIN| BEIN JEEM FHD" tvg-logo="https://lo1.in/beinn/beinjeem.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN JEEM FHD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/22791.m3u8
-#EXTINF:-1 tvg-id="bejunior.qa" tvg-name="BEIN|  BEIN BE JUNIOR" tvg-logo="https://lo1.in/FCB/beinet1.png" group-title="AR | BEIN ENTERTAINMENT",BEIN|  BEIN BE JUNIOR
+#EXTINF:-1 tvg-id="bejunior.qa" tvg-name="BEIN|  BEIN BE JUNIOR" tvg-logo="https://lo1.in/FCB/beinet1.png" group-title="SA | BEIN ENTERTAINMENT",BEIN|  BEIN BE JUNIOR
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/6469.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN CARTOONITO HD" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN CARTOONITO HD
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN CARTOONITO HD" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN CARTOONITO HD
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287683.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN JEEM HEVC" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN JEEM HEVC
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN JEEM HEVC" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN JEEM HEVC
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287688.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN BARAEAM HEVC" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN BARAEAM HEVC
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN BARAEAM HEVC" tvg-logo="https://lo1.in/FCB/beinet.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN BARAEAM HEVC
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1287689.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 1 KIDS" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 1 KIDS
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 1 KIDS" tvg-logo="https://lo1.in/beinn/od.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN OD 1 KIDS
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142103.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 2 KIDS" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 2 KIDS
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 2 KIDS" tvg-logo="https://lo1.in/beinn/od.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN OD 2 KIDS
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142102.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 3 KIDS" tvg-logo="https://lo1.in/beinn/od.png" group-title="AR | BEIN ENTERTAINMENT",BEIN| BEIN OD 3 KIDS
+#EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 3 KIDS" tvg-logo="https://lo1.in/beinn/od.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN OD 3 KIDS
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142101.m3u8
