@@ -291,3 +291,49 @@ http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1317.m3u8
 #EXTINF:-1 tvg-id="HubPremier11.sg" tvg-name="HUB PREMIER 11" tvg-logo="https://lo1.in/uk/hubpr.png" group-title="SG | HUB PREMIER SPORTS",HUB PREMIER 11
 http://premdnslus.com/live/VH1FU1QS/C3FY1GXB/1316.m3u8
 
+EXTINF:-1 tvg-id="" tvg-name="✦●✦ LATIN SPORT ✦●✦" tvg-logo="https://lo1.in/ppvs/LATIN.png" group-title="VIP | LATIN SPORT PPV",✦●✦ LATIN SPORT ✦●✦
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410988.m3u8
+#EXTINF:-1 tvg-id="daznlaliga.es" tvg-name="LATIN-LT| DAZN LALIGA 1 HD" tvg-logo="https://lo1.in/sp/dazn1.png" group-title="VIP | LATIN SPORT PPV",LATIN-LT| DAZN LALIGA 1 HD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1415232.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LATIN-MX| AYM SPORTS TV FHD" tvg-logo="https://lo1.in/mex/flg.png" group-title="VIP | LATIN SPORT PPV",LATIN-MX| AYM SPORTS TV FHD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410748.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LATIN-MX| TIGO SPORTS LATINO" tvg-logo="https://lo1.in/mex/flg.png" group-title="VIP | LATIN SPORT PPV",LATIN-MX| TIGO SPORTS LATINO
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410749.m3u8
+#EXTINF:-1 tvg-id="tudn.mx" tvg-name="LATIN-MX| AYM SPORTS 2 FHD" tvg-logo="https://lo1.in/mex/flg.png" group-title="VIP | LATIN SPORT PPV",LATIN-MX| AYM SPORTS 2 FHD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410746.m3u8
+#EXTINF:-1 tvg-id="azteca7.mx" tvg-name="LATIN-MX| HI Sports" tvg-logo="https://lo1.in/mex/flg.png" group-title="VIP | LATIN SPORT PPV",LATIN-MX| HI Sports
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410747.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LATIN-MX| ESPN 2 HD" tvg-logo="https://lo1.in/mex/espn.png" group-title="VIP | LATIN SPORT PPV",LATIN-MX| ESPN 2 HD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410744.m3u8
+#EXTINF:-1 tvg-id="lasestrellas.mx" tvg-name="LATIN-MX| ESPN HD" tvg-logo="https://lo1.in/mex/espn.png" group-title="VIP | LATIN SPORT PPV",LATIN-MX| ESPN HD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410745.m3u8
+#EXTINF:-1 tvg-id="directtvsportscheddule.ar" tvg-name="LATIN-ARG| DIRECT TV SPORTS" tvg-logo="https://lo1.in/arg/flg.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| DIRECT TV SPORTS
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410777.m3u8
+#EXTINF:-1 tvg-id="espn.ar" tvg-name="LATIN-ARG| ESPN" tvg-logo="https://lo1.in/mex/esp.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| ESPN
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410775.m3u8
+#EXTINF:-1 tvg-id="espn2.ar" tvg-name="LATIN-ARG| ESPN 2" tvg-logo="https://lo1.in/mex/esp.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| ESPN 2
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410776.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LATIN-CO| CLARO SPORTS" tvg-logo="https://lo1.in/col/clrspsl.png" group-title="VIP | LATIN SPORT PPV",LATIN-CO| CLARO SPORTS
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410782.m3u8
+#EXTINF:-1 tvg-id="globo.br" tvg-name="LATIN-BR| FOX SPORTS HD" tvg-logo="https://lo1.in/BR/fxsp.png" group-title="VIP | LATIN SPORT PPV",LATIN-BR| FOX SPORTS HD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410771.m3u8
+#EXTINF:-1 tvg-id="sportv.br" tvg-name="LATIN-BR| SPORTV 1 HD" tvg-logo="https://lo1.in/BR/sp1.png" group-title="VIP | LATIN SPORT PPV",LATIN-BR| SPORTV 1 HD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410772.m3u8
+#EXTINF:-1 tvg-id="sportv2.br" tvg-name="LATIN-BR| SPORTV 2 HD" tvg-logo="https://lo1.in/BR/spt2.png" group-title="VIP | LATIN SPORT PPV",LATIN-BR| SPORTV 2 HD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410773.m3u8
+#EXTINF:-1 tvg-id="sportv3.br" tvg-name="LATIN-BR| SPORTV 3 HD" tvg-logo="https://lo1.in/BR/spt3.png" group-title="VIP | LATIN SPORT PPV",LATIN-BR| SPORTV 3 HD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410774.m3u8
+#EXTINF:-1 tvg-id="cnctv3.tt" tvg-name="LATIN-ARG| TYC SPORTS HD" tvg-logo="https://lo1.in/arg/tycsp.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| TYC SPORTS HD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410762.m3u8
+#EXTINF:-1 tvg-id="espncaribbean.jm" tvg-name="LATIN-CAR| ESPN CARIBBEAN FHD" tvg-logo="https://lo1.in/car/espcar.png" group-title="VIP | LATIN SPORT PPV",LATIN-CAR| ESPN CARIBBEAN FHD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410757.m3u8
+#EXTINF:-1 tvg-id="espn2caribbean.jm" tvg-name="LATIN-CAR| ESPN 2 CARIBBEAN HD" tvg-logo="https://lo1.in/car/espcar.png" group-title="VIP | LATIN SPORT PPV",LATIN-CAR| ESPN 2 CARIBBEAN HD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410758.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="LATIN-CAR| ESPN 3 CARIBBEAN HD" tvg-logo="https://lo1.in/car/nicr.png" group-title="VIP | LATIN SPORT PPV",LATIN-CAR| ESPN 3 CARIBBEAN HD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410759.m3u8
+#EXTINF:-1 tvg-id="flowsports.jm" tvg-name="LATIN-CAR| FLOW SPORTS FHD" tvg-logo="https://lo1.in/car/flwsp.png" group-title="VIP | LATIN SPORT PPV",LATIN-CAR| FLOW SPORTS FHD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410760.m3u8
+#EXTINF:-1 tvg-id="televisionjamaicasports.jm" tvg-name="LATIN-CAR| TVJ SPORTS JAMAICA HD" tvg-logo="https://lo1.in/car/tjsp.png" group-title="VIP | LATIN SPORT PPV",LATIN-CAR| TVJ SPORTS JAMAICA HD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410761.m3u8
+#EXTINF:-1 tvg-id="canal13.cl" tvg-name="LATIN-ARG| TNT SPORTS HD" tvg-logo="https://lo1.in/arg/tntsp.png" group-title="VIP | LATIN SPORT PPV",LATIN-ARG| TNT SPORTS HD
+http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1410779.m3u8
