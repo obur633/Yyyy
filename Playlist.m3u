@@ -577,3 +577,5 @@ http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142103.m3u8
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142102.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="BEIN| BEIN OD 3 KIDS" tvg-logo="https://lo1.in/beinn/od.png" group-title="SA | BEIN ENTERTAINMENT",BEIN| BEIN OD 3 KIDS
 http://premdnslus.com:80/live/MAG93CJP6SD/MDAVH36A/1142101.m3u8
+#EXTINF:-1 tvg-id="ArenaSport1Premium.si@SD" tvg-logo="https://i.imgur.com/csv6YsL.png" group-title="Sports",Arena Sport 1 Premium
+http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8
